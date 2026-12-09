@@ -5,7 +5,7 @@
 
 Gaming tools, custom userscripts and experiments — made for the gaming community.
 
-🌐 **Website:** https://levkhukr-maker.github.io/pixel_studio/
+🌐 **Website:** https://github.com/levkhukr-maker/pixelstudio_site
 
 💜 **GitHub:** https://github.com/levkhukr-maker/pixel_studio
 
