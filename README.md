@@ -1,120 +1,164 @@
-# PIXEL STUDIO
 
-### Game created for fun.
+# ✦ PIXEL STUDIO
 
-Welcome to **PIXEL STUDIO** — a creative project focused on gaming, JavaScript and useful tools.
+**PIXEL STUDIO** is a creative gaming project by **levkhukr-maker**.
 
----
+Gaming tools, custom userscripts and experiments — made for the gaming community.
 
-## 🚀 Features
+🌐 **Website:** https://levkhukr-maker.github.io/pixel_studio/
 
-- 🎮 Gaming projects
-- ⚡ Tampermonkey userscripts
-- 🖱️ CPS Counter
-- 📊 FPS Counter
-- 🌙 Modern dark design
-- 💜 Purple visual theme
-- 📱 Responsive website
+💜 **GitHub:** https://github.com/levkhukr-maker/pixel_studio
 
 ---
 
-## 📦 PIXEL STUDIO MENU
+## ✦ PIXEL STUDIO MENU
 
-Our custom Tampermonkey menu includes:
+PIXEL STUDIO MENU is a compact Tampermonkey userscript.
 
-- **CPS Counter** — counts left mouse clicks per second.
-- **FPS Counter** — measures browser animation frame rate.
-- **Reset CPS** — resets the click counter.
-- **Show / Hide** — opens or hides the menu.
-- **Compact design** — black and purple interface.
+### Features
 
----
-
-## 📥 How to install PIXEL STUDIO MENU
-
-### Step 1 — Install Tampermonkey
-
-Tampermonkey is a browser extension that allows you to install and run userscripts.
-
-1. Open the [Tampermonkey page in the Chrome Web Store](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo).
-2. Click **Add to Chrome**.
-3. Confirm by clicking **Add extension**.
-4. Wait until the extension is installed.
-
-### Step 2 — Enable userscripts
-
-On newer versions of Chrome:
-
-1. Open `chrome://extensions`.
-2. Find **Tampermonkey**.
-3. Click **Details**.
-4. If available, turn on **Allow User Scripts**.
-5. Return to your browser.
-
-### Step 3 — Install our menu
-
-1. Click the button below:
-
-   **[⬇️ INSTALL PIXEL STUDIO MENU](https://github.com/levkhukr-maker/pixel_studio/raw/refs/heads/main/pixel-studio.user.js)**
-
-2. Tampermonkey should open the installation page.
-3. Check that the script name is **PIXEL STUDIO MENU**.
-4. Click **Install**.
-
-### Step 4 — Open the menu
-
-1. Open a website in your browser.
-2. Find the small **✦** button in the top-right corner.
-3. Click it to show or hide PIXEL STUDIO MENU.
-4. Enjoy! 💜
+- CPS Counter — counts left mouse clicks per second.
+- FPS Counter — counts browser animation frames per second.
+- Reset CPS — resets the click counter.
+- Toggle Button — show or hide the menu.
+- Compact black and purple design.
 
 ---
 
-## ⚙️ Manual installation
+## 📥 Installation
 
-If automatic installation does not work:
+### Method 1 — Automatic installation
 
-1. Click the Tampermonkey icon.
-2. Open **Dashboard**.
-3. Click the **+** tab to create a new script.
-4. Replace the editor contents with the code from [`pixel-studio.user.js`](https://github.com/levkhukr-maker/pixel_studio/blob/main/pixel-studio.user.js).
-5. Save using `Ctrl + S`.
-6. Refresh the page.
+**Step 1. Install Tampermonkey**
+
+Open the Chrome Web Store:
+
+https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo
+
+Click **Add to Chrome** and install the extension.
+
+**Step 2. Install PIXEL STUDIO MENU**
+
+Open the userscript:
+
+https://github.com/levkhukr-maker/pixel_studio/raw/refs/heads/main/pixel-studio.user.js
+
+Tampermonkey should offer to install the script.
+
+Click **Install**.
+
+**Step 3. Open a website**
+
+Open or refresh a webpage. You should see the PIXEL STUDIO toggle button ✦.
 
 ---
 
-## 🌐 Website
+### Method 2 — Manual installation from GitHub
 
-Visit our website:
+You can also install the menu manually from the repository.
 
-[Download PIXEL STUDIO](https://github.com/levkhukr-maker/pixel_studio/raw/refs/heads/main/pixel-studio.user.js)
+**Step 1.** Open the GitHub repository:
+
+https://github.com/levkhukr-maker/pixel_studio
+
+**Step 2.** Find the file `pixel-studio.user.js`.
+
+**Step 3.** Open the file and click **Raw**.
+
+**Step 4.** Copy the userscript code.
+
+**Step 5.** Open the Tampermonkey Dashboard.
+
+**Step 6.** Click the **+** button to create a new script.
+
+**Step 7.** Select the existing editor content, paste the copied code and press `Ctrl + S`.
+
+**Step 8.** Refresh the webpage.
+
+---
+
+## 🖥️ Website installation / development
+
+To edit the website, download or clone this repository.
+
+Project structure:
+
+```text
+pixel_studio/
+├── index.html
+├── README.md
+├── pixel-studio.user.js
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+└── images/
+    ├── logo.png
+    └── Screenshot 2026-12-09 15.37.12.png
+```
+
+Open the project folder in Visual Studio Code.
+
+Open `index.html` in your browser to preview the website.
+
+---
+
+## ✦ Website features
+
+- Modern dark design
+- Purple accent colors
+- Responsive navigation
+- Mobile menu
+- Loading screen
+- Custom cursor
+- Light and dark themes
+- Animated statistics
+- Projects section
+- Downloads section
+- CPS and FPS demo
+- Changelog
+- Screenshot preview
+- Back to top button
+- GitHub repository link
+
+---
+
+## 🛠️ Technologies
+
+- HTML5
+- CSS3
+- JavaScript
+- Tampermonkey Userscript
+
+---
+
+## 📌 Versions
+
+| Project | Version |
+|---|---|
+| PIXEL STUDIO Website | 2.0 |
+| PIXEL STUDIO MENU | 1.2 |
 
 ---
 
 ## 👨‍💻 Developer
 
-**levkhukr-maker**
+**Created by:** `levkhukr-maker`
 
-GitHub: [@levkhukr-maker](https://github.com/levkhukr-maker)
+**GitHub:** https://github.com/levkhukr-maker
 
----
-
-## 📋 Version History
-
-| Version | Changes |
-|---|---|
-| 1.0 | Initial userscript |
-| 1.2 | CPS and FPS counters |
-| 2.0 | Website redesign and new features |
+**Repository:** https://github.com/levkhukr-maker/pixel_studio
 
 ---
 
-## 🔒 Safety
+## ⚠️ Important
 
-Only install scripts from sources you trust. Userscripts can interact with web pages, so review their code and permissions before installing.
+PIXEL STUDIO MENU is a userscript. It runs on webpages covered by its Tampermonkey permissions.
+
+Only install userscripts from sources you trust. Review the code before installing it.
+
+The FPS counter measures browser animation frames, not necessarily the game's internal FPS.
 
 ---
 
-## 💜 Made with passion
-
-**PIXEL STUDIO — Game created for fun.**
+**PIXEL STUDIO — Create. Play. Improve.**
