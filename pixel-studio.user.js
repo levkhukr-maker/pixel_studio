@@ -1,218 +1,196 @@
 
 // ==UserScript==
-// @name         Pixel Studio Click Counter
-// @namespace    PixelStudio
-// @version      1.0
-// @description  Stylish FPS click counter
+// @name         PIXEL STUDIO MENU
+// @namespace    pixel-studio
+// @version      1.2
+// @description  CPS and FPS counter by levkhukr-maker
+// @author       levkhukr-maker
 // @match        *://*/*
 // @grant        none
 // ==/UserScript==
 
-(() => {
+(function () {
     "use strict";
+
+    if (document.getElementById("pixel-studio-menu")) return;
 
     const style = document.createElement("style");
     style.textContent = `
         @import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&display=swap');
 
-        #ps-panel {
+        #pixel-studio-menu {
             position: fixed;
             top: 100px;
-            right: 20px;
+            right: 25px;
             width: 150px;
-            padding: 13px;
-            background: rgba(8,8,8,.96);
-            border: 1px solid #29202f;
-            border-radius: 13px;
+            padding: 12px;
+            background: #050505;
             color: white;
-            font-family: Raleway, sans-serif;
-            z-index: 2147483647;
-            box-shadow: 0 8px 30px #0009;
-            user-select: none;
+            font-family: "Raleway", sans-serif;
+            border: 1px solid #a855f7;
+            border-radius: 12px;
+            box-shadow: 0 0 25px #a855f733;
+            z-index: 999999;
         }
 
-        #ps-header {
+        #pixel-studio-menu .ps-title {
+            text-align: center;
+            font-size: 15px;
+            font-weight: 800;
+            margin-bottom: 12px;
+            letter-spacing: 1px;
+        }
+
+        #pixel-studio-menu .ps-title span {
+            color: #a855f7;
+        }
+
+        #pixel-studio-menu .ps-line {
+            height: 1px;
+            background: #a855f7;
+            margin-bottom: 12px;
+        }
+
+        #pixel-studio-menu .ps-stat {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding-bottom: 10px;
-            border-bottom: 1px solid #29202f;
-            cursor: move;
-        }
-
-        #ps-title {
-            font-size: 13px;
-            font-weight: 800;
-        }
-
-        #ps-title span {
-            color: #a855f7;
-        }
-
-        #ps-close {
-            color: #888;
-            background: none;
-            border: 0;
-            font-size: 17px;
-            cursor: pointer;
-        }
-
-        .ps-label {
-            color: #888;
-            font-size: 9px;
-            font-weight: 700;
-            letter-spacing: 1px;
-            margin-top: 12px;
-        }
-
-        .ps-value {
-            font-size: 29px;
-            font-weight: 800;
-            margin-top: 2px;
-        }
-
-        #ps-cps {
-            color: #c084fc;
-        }
-
-        .ps-value small {
-            font-size: 10px;
-            color: #a855f7;
-        }
-
-        #ps-reset {
-            width: 100%;
-            margin-top: 13px;
-            padding: 8px;
-            border: 1px solid #7133a4;
+            padding: 9px 7px;
+            margin-bottom: 7px;
+            background: #111;
+            border: 1px solid #222;
             border-radius: 7px;
-            background: #1b1025;
+            font-size: 11px;
+            font-weight: 700;
+        }
+
+        #pixel-studio-menu .ps-value {
             color: #c084fc;
+            font-size: 13px;
+        }
+
+        #pixel-studio-menu .ps-button {
+            width: 100%;
+            padding: 9px 5px;
+            margin-bottom: 7px;
+            background: #111;
+            color: #aaa;
+            border: 1px solid #222;
+            border-radius: 7px;
             font-family: inherit;
-            font-size: 10px;
+            font-size: 11px;
             font-weight: 700;
             cursor: pointer;
+            transition: 0.2s;
         }
 
-        #ps-reset:hover {
-            background: #a855f7;
+        #pixel-studio-menu .ps-button:hover {
             color: white;
+            background: #a855f7;
+            border-color: #a855f7;
         }
 
-        #ps-toggle {
+        #pixel-studio-menu .ps-footer {
+            margin-top: 5px;
+            text-align: center;
+            color: #666;
+            font-size: 9px;
+        }
+
+        #pixel-studio-toggle {
             position: fixed;
-            top: 100px;
-            right: 20px;
-            z-index: 2147483647;
-            padding: 9px 12px;
-            border: 1px solid #7133a4;
+            top: 60px;
+            right: 25px;
+            width: 35px;
+            height: 35px;
+            border: 1px solid #a855f7;
             border-radius: 9px;
-            background: #080808;
-            color: #c084fc;
-            font: 700 11px Raleway, sans-serif;
+            background: #050505;
+            color: #a855f7;
+            font-size: 19px;
             cursor: pointer;
+            z-index: 999999;
         }
     `;
 
     document.head.appendChild(style);
 
-    const panel = document.createElement("div");
-    panel.id = "ps-panel";
-
-    panel.innerHTML = `
-        <div id="ps-header">
-            <div id="ps-title">PIXEL <span>STUDIO.</span></div>
-            <button id="ps-close">×</button>
-        </div>
-        <div class="ps-label">TOTAL CLICKS</div>
-        <div class="ps-value" id="ps-clicks">0</div>
-        <div class="ps-label">CLICKS PER SECOND</div>
-        <div class="ps-value" id="ps-cps">0.0 <small>CPS</small></div>
-        <button id="ps-reset">↻ RESET</button>
-    `;
-
     const toggle = document.createElement("button");
-    toggle.id = "ps-toggle";
-    toggle.textContent = "PS";
-
-    document.body.appendChild(panel);
+    toggle.id = "pixel-studio-toggle";
+    toggle.textContent = "✦";
     document.body.appendChild(toggle);
 
-    let clicks = 0;
-    let clickTimes = [];
+    const menu = document.createElement("div");
+    menu.id = "pixel-studio-menu";
 
-    const clicksDisplay = panel.querySelector("#ps-clicks");
-    const cpsDisplay = panel.querySelector("#ps-cps");
+    menu.innerHTML = `
+        <div class="ps-title">PIXEL <span>STUDIO</span></div>
+        <div class="ps-line"></div>
 
-    document.addEventListener("mousedown", (event) => {
-        if (event.button !== 0 && event.button !== 2) return;
+        <div class="ps-stat">
+            <span>CPS</span>
+            <span class="ps-value" id="ps-cps">0</span>
+        </div>
 
-        if (panel.contains(event.target) || toggle.contains(event.target)) return;
+        <div class="ps-stat">
+            <span>FPS</span>
+            <span class="ps-value" id="ps-fps">0</span>
+        </div>
 
-        clicks++;
-        clickTimes.push(Date.now());
+        <div class="ps-line"></div>
 
-        clicksDisplay.textContent = clicks.toLocaleString();
-    }, true);
+        <button class="ps-button" id="ps-reset">RESET CPS</button>
 
-    document.addEventListener("contextmenu", (event) => {
-        if (!panel.contains(event.target) && !toggle.contains(event.target)) {
-            event.preventDefault();
-        }
+        <div class="ps-footer">by levkhukr-maker</div>
+    `;
+
+    document.body.appendChild(menu);
+
+    toggle.addEventListener("click", () => {
+        menu.style.display = menu.style.display === "none" ? "block" : "none";
+    });
+
+    let clicks = [];
+    const cpsElement = document.getElementById("ps-cps");
+
+    document.addEventListener("mousedown", event => {
+        if (event.button !== 0) return;
+
+        const now = Date.now();
+        clicks.push(now);
+        clicks = clicks.filter(time => now - time < 1000);
+        cpsElement.textContent = clicks.length;
     });
 
     setInterval(() => {
         const now = Date.now();
-        clickTimes = clickTimes.filter(time => now - time < 1000);
-
-        cpsDisplay.innerHTML =
-            clickTimes.length.toFixed(1) + " <small>CPS</small>";
+        clicks = clicks.filter(time => now - time < 1000);
+        cpsElement.textContent = clicks.length;
     }, 100);
 
-    panel.querySelector("#ps-reset").addEventListener("click", () => {
-        clicks = 0;
-        clickTimes = [];
-        clicksDisplay.textContent = "0";
-        cpsDisplay.innerHTML = '0.0 <small>CPS</small>';
+    document.getElementById("ps-reset").addEventListener("click", () => {
+        clicks = [];
+        cpsElement.textContent = "0";
     });
 
-    panel.querySelector("#ps-close").addEventListener("click", () => {
-        panel.style.display = "none";
-        toggle.style.display = "block";
-    });
+    let frames = 0;
+    let lastTime = performance.now();
+    const fpsElement = document.getElementById("ps-fps");
 
-    toggle.addEventListener("click", () => {
-        panel.style.display = "block";
-        toggle.style.display = "none";
-    });
+    function countFPS(now) {
+        frames++;
 
-    toggle.style.display = "none";
+        if (now - lastTime >= 1000) {
+            fpsElement.textContent = Math.round(
+                frames * 1000 / (now - lastTime)
+            );
 
-    const header = panel.querySelector("#ps-header");
-    let dragging = false;
-    let offsetX = 0;
-    let offsetY = 0;
+            frames = 0;
+            lastTime = now;
+        }
 
-    header.addEventListener("mousedown", (event) => {
-        if (event.target.id === "ps-close") return;
+        requestAnimationFrame(countFPS);
+    }
 
-        dragging = true;
-        const rect = panel.getBoundingClientRect();
-
-        offsetX = event.clientX - rect.left;
-        offsetY = event.clientY - rect.top;
-        panel.style.right = "auto";
-    });
-
-    document.addEventListener("mousemove", (event) => {
-        if (!dragging) return;
-
-        panel.style.left = (event.clientX - offsetX) + "px";
-        panel.style.top = (event.clientY - offsetY) + "px";
-    });
-
-    document.addEventListener("mouseup", () => {
-        dragging = false;
-    });
-
+    requestAnimationFrame(countFPS);
 })();
