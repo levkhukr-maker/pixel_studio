@@ -13,12 +13,11 @@ A stylish and lightweight click counter for FPS games.
 
 ## Installation
 
-1. Install [Tampermonkey](https://www.tampermonkey.net/).
-2. Open the script in this repository.
-3. Copy the code.
-4. Open the Tampermonkey dashboard.
-5. Create a new script and paste the code.
-6. Save and refresh your game.
+[![Install with Tampermonkey](https://img.shields.io/badge/Install-Tampermonkey-purple?logo=tampermonkey)](ТВОЄ_RAW_ПОСИЛАННЯ)
+
+1. Install Tampermonkey.
+2. Click the Install button.
+3. Confirm installation.
 
 ## 🛠️ Made with
 - JavaScript
