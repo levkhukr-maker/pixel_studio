@@ -11,9 +11,9 @@ A stylish and lightweight click counter for FPS games.
 - 💻 Compact 150px interface.
 - 👁️ Hide and show the menu.
 
-## Installation
+## 📥 Install Pixel Studio
 
-[![Install with Tampermonkey](https://img.shields.io/badge/Install-Tampermonkey-purple?logo=tampermonkey)](ТВОЄ_RAW_ПОСИЛАННЯ)
+[![Install with Tampermonkey](https://img.shields.io/badge/Install-Tampermonkey-purple?logo=tampermonkey)](https://github.com/levkhukr-maker/pixel_studio/raw/refs/heads/main/pixel-studio.user.js)
 
 1. Install Tampermonkey.
 2. Click the Install button.
