@@ -1,30 +1,34 @@
-## Pixel Studio 
 
-A stylish and lightweight click counter for FPS games.
+# ✦ PIXEL STUDIO
 
-## ✨ Features
-- 🖱️ Counts left and right mouse clicks together.
-- ⚡ Real-time CPS (Clicks Per Second).
-- 🔄 Reset button.
-- 🎨 Modern black and purple design.
-- 📌 Draggable floating window.
-- 💻 Compact 150px interface.
-- 👁️ Hide and show the menu.
+A simple and modern gaming userscript with a clean interface.
 
-## 📥 Install Pixel Studio
+## Features
 
-[![Install with Tampermonkey](https://img.shields.io/badge/Install-Tampermonkey-purple?logo=tampermonkey)](https://github.com/levkhukr-maker/pixel_studio/raw/refs/heads/main/pixel-studio.user.js)
+- ⚡ CPS Counter
+- 🎮 FPS Counter
+- 🎨 Modern dark interface
+- 💜 Purple design
+- 🔄 Reset CPS button
+- 📱 Compact menu
+
+## Installation
 
 1. Install Tampermonkey.
-2. Click the Install button.
-3. Confirm installation.
+2. Open the userscript file.
+3. Click Install.
+4. Open your game and enjoy!
 
-## 🛠️ Made with
-- JavaScript
-- CSS
-- HTML
+## Download
 
-## 👨‍💻 Developer
-**PIXEL STUDIO**
+[Download PIXEL STUDIO](https://github.com/levkhukr-maker/pixel_studio/raw/refs/heads/main/pixel-studio.user.js)
 
-*Simple tools. Better experience.*
+## Developer
+
+**levkhukr-maker**
+
+GitHub: https://github.com/levkhukr-maker
+
+---
+
+© 2026 PIXEL STUDIO. All rights reserved.
