@@ -1,4 +1,4 @@
-# 💜 PIXEL STUDIO
+# PIXEL STUDIO
 
 ### Game created for fun.
 
